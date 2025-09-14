@@ -1,0 +1,124 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: hsl(216, 12%, 8%);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 150px;
+    font-size: 13px;
+   font-family: 'Overpass', sans-serif;
+}
+.container{
+    display: flex;
+    gap: 10px;
+}
+.card1{
+    background-color: hsl(213, 19%, 18%);
+    width: 270px;
+    padding: 30px 17px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+.cardwriting1{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.cardwriting2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.cardimage1{
+    background-color: hsl(215, 20%, 25%);
+    border-radius: 60%;
+    width: 30px;
+    height: 25px;
+    padding: 15px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cardimage1 img{
+    width: 12px;
+    height: 12px;
+}
+
+.cardwriting1 p{
+    font-size: 11px;
+    line-height: 17px;
+    color: hsl(217, 12%, 63%);
+}
+.cardwriting1 h3{
+    font-size: 17px;
+    letter-spacing: 1px;
+}
+
+.cardwriting2 p{
+    font-size: 11px;
+    line-height: 17px;
+    color: hsl(217, 12%, 63%);
+}
+.cardwriting2 h3{
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+.cardbtns1{
+    display: flex;
+    justify-content: space-around;
+}
+.btns{
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    border: none;
+    background-color:hsl(215, 20%, 25%) ;
+    color:hsl(217, 12%, 63%) ;  
+}
+.btns:hover{
+    background-color: hsl(25, 97%, 53%);
+    color: black;
+    cursor: pointer;
+}
+.btns:focus{
+    background-color: white;
+    color: black;
+}
+.submitbtn1{
+    border: none;
+    background-color: hsl(25, 97%, 53%);
+    height: 30px;
+    border-radius: 50px;
+    letter-spacing: 1px;
+    font-family: 'Overpass', sans-serif;
+}
+.submitbtn1:hover{
+    background-color: white;
+    cursor: pointer;
+}
+.card2{
+    background-color: hsl(213, 19%, 18%);
+    width: 270px;
+    padding: 30px 12px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    display: none;
+}
+.cardimage2 img{
+     width: 100px;
+     height: 70px;
+}
